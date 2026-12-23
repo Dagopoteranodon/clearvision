@@ -1,0 +1,9 @@
+:root {
+--background-image: url("https://media.discordapp.net/attachments/1585202780606439434/1585202914849202206/BlueGirl.png?ex=6b2ccec2&is=6b2b7d42&hm=d77c0b9b8908932d60ee2ca57328fc575c080e2607e99596857e130931abde39&format=webp&quality=lossless&width=1024&height=576");
+--main-color: #eeb2ce;
+--hover-color: #e6a9c6;
+--background-shading-percent: 75%;
+--background-size: cover;
+--background-position: center;
+--background-blur: 0px;
+}
